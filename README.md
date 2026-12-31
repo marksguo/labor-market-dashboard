@@ -226,5 +226,5 @@ All data via [FRED (Federal Reserve Bank of St. Louis)](https://fred.stlouisfed.
 ## Author
 
 **Marks Guo**
-Statistics & Finance, University of Rochester (GPA 3.70, graduating June 2027)
+Statistics & Finance, University of Rochester (GPA 3.70, graduating May 2027)
 [Portfolio](https://marksguo.github.io/) · [GitHub](https://github.com/marksguo) · [Tableau](https://public.tableau.com/app/profile/guomarks)
